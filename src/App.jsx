@@ -5,7 +5,7 @@ import VendorList from "./Pages/VendorList"; // The Listing Page
 import VendorDetail from "./Pages/VendorDetail";
 import Checkout from "./Pages/Checkout";
 import Auth from "./Pages/Auth";
-import Profile from "./pages/Profile";
+import Profile from "./Pages/Profile";
 import VendorDashboard from "./Pages/VendorDashboard";
 import AdminDashboard from "./Pages/AdminDashboard";
 import Footer from "./Components/Footer";
