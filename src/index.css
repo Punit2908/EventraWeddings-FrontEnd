@@ -1,0 +1,25 @@
+:root {
+  /* --- REFINED COLOR PALETTE --- */
+  /* Primary Brand Text/Dark Color (Dark Maroon/Brown from image) */
+  --primary-brand: #A52A2A; 
+  
+  /* Primary Text Color (Dark Slate/Black) */
+  --text-main: #2C2C2C;
+  
+  /* Accent Gold (Used for bottom bar and logo ring) */
+  --accent-gold: #FFC107; 
+  
+  /* Vendor Action (The prominent Purple/Violet from the image) */
+  --vendor-action: #6A1B9A; 
+
+  /* Rest remains the same */
+  --navbar-height: 70px;
+  --bg-color: #FFFDF7; 
+}
+/* ... rest of your global CSS */
+body {
+  margin: 0;
+  background-color: var(--bg-color);
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-main);
+}
