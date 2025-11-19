@@ -52,7 +52,7 @@ const Hero = () => {
             {/* Service Search Input */}
             <div className="input-group service-group">
               <label>Service</label>
-              <input 
+              <input id='search-input'
                 type="text" 
                 placeholder="e.g. Banquet Hall, Makeup Artist..." 
                 value={searchParams.category}
